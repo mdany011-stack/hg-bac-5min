@@ -1,0 +1,17 @@
+{
+  "version": "1.0.0",
+  "disclaimerAr": "تطبيق للمراجعة. البرنامج الرسمي هو برنامج وزارة التربية والمناهج. ليست وثيقة رسمية للوزارة أو الديوان الوطني للامتحانات.",
+  "disclaimerFr": "Appui à la révision. Le programme officiel est celui du MEN. Ceci n’est pas un document officiel MEN / ONPS / ONEC.",
+  "units": [
+    {
+      "id": "hist-dz-1945-1989",
+      "subject": "histoire",
+      "file": "histoire_algerie_1945_1989.json"
+    },
+    {
+      "id": "geo-puissances",
+      "subject": "geo",
+      "file": "geo_puissances.json"
+    }
+  ]
+}
