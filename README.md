@@ -47,3 +47,11 @@ IDs **test** Google. Voir [ADMOB.md](ADMOB.md).
 ## Site
 
 HTML statique dans `docs/` (GitHub Pages, branche `main`, dossier `/docs`).
+
+Le token GitHub App de Cursor **ne peut pas activer Pages** (`403 Resource not accessible by integration` sur `POST /repos/.../pages`). Une fois, le fondateur :
+
+1. Ouvre https://github.com/mdany011-stack/hg-bac-5min/settings/pages
+2. **Build and deployment → Source :** Deploy from a branch
+3. **Branch :** `main` · **Folder :** `/docs` → Save
+
+URL : https://mdany011-stack.github.io/hg-bac-5min/
