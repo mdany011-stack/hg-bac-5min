@@ -3,7 +3,7 @@
 Révision **Histoire-Géographie 3AS / BAC Algérie**. Sessions de 5 minutes, arabe d’abord, **sans compte**, progression **SQLite locale**.
 
 - **Pas une PWA.** Application Flutter → APK Android.
-- **Pas de Play Store / App Store** en v1. Distribution = [GitHub Releases](https://github.com/mdany011-stack/hg-bac-5min/releases) + [site vitrine](https://mdany011-stack.github.io/hg-bac-5min/).
+- **Pas de Play Store / App Store** en v1. Distribution = [GitHub Releases](https://github.com/mdany011-stack/hg-bac-5min/releases) + [site vitrine](https://teal-thekla-20.tiiny.site/).
 - **Pas d’IPA** sur le site. iOS plus tard.
 
 Éditeur : **Mohamed Cherif Mehi DANI** ([mdany011-stack](https://github.com/mdany011-stack)).
@@ -46,12 +46,14 @@ IDs **test** Google. Voir [ADMOB.md](ADMOB.md).
 
 ## Site
 
-HTML statique dans `docs/` (GitHub Pages, branche `main`, dossier `/docs`).
+**En ligne (HTTP 200, `text/html`) :** https://teal-thekla-20.tiiny.site/
 
-Le token GitHub App de Cursor **ne peut pas activer Pages** (`403 Resource not accessible by integration` sur `POST /repos/.../pages`). Une fois, le fondateur :
+Miroir GitHub : `index.html` + `privacy.html` à la **racine** du dépôt et dans `docs/`.
 
-1. Ouvre https://github.com/mdany011-stack/hg-bac-5min/settings/pages
+L’URL GitHub Pages prévue, https://mdany011-stack.github.io/hg-bac-5min/ , reste **404**. Le GitHub App / `GITHUB_TOKEN` ne peut pas créer un site Pages (`403 Resource not accessible by integration` sur `POST /repos/.../pages`, pas de PAT). Pour l’activer (une fois) :
+
+1. https://github.com/mdany011-stack/hg-bac-5min/settings/pages
 2. **Build and deployment → Source :** Deploy from a branch
-3. **Branch :** `main` · **Folder :** `/docs` → Save
+3. **Branch :** `main` · **Folder :** `/` (racine) → Save
 
-URL : https://mdany011-stack.github.io/hg-bac-5min/
+Ensuite le workflow `.github/workflows/pages.yml` pourra déployer `docs/`.
